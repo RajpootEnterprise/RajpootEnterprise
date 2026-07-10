@@ -1,0 +1,63 @@
+<svg width="760" height="330" viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#7EE787"/>
+    </linearGradient>
+    <style>
+      .lbl { font-family: 'Segoe UI', sans-serif; font-size: 15px; fill: #C9D1D9; font-weight: 600; }
+      .pct { font-family: 'Fira Code', monospace; font-size: 13px; fill: #8B949E; }
+      .track { fill: #21262d; }
+    </style>
+  </defs>
+  <rect width="760" height="330" fill="#0d1117" rx="12"/>
+
+  <!-- Row template: label, track, animated fill -->
+  <!-- Java 90% -->
+  <text x="20" y="35" class="lbl">Java / Spring Boot</text>
+  <text x="700" y="35" class="pct" text-anchor="end">90%</text>
+  <rect x="20" y="45" width="700" height="14" rx="7" class="track"/>
+  <rect x="20" y="45" height="14" rx="7" fill="url(#barGrad)">
+    <animate attributeName="width" values="0;630;630" keyTimes="0;0.6;1" dur="2.4s" fill="freeze"/>
+  </rect>
+
+  <!-- Microservices 88% -->
+  <text x="20" y="85" class="lbl">Microservices Architecture</text>
+  <text x="700" y="85" class="pct" text-anchor="end">88%</text>
+  <rect x="20" y="95" width="700" height="14" rx="7" class="track"/>
+  <rect x="20" y="95" height="14" rx="7" fill="url(#barGrad)">
+    <animate attributeName="width" values="0;616;616" keyTimes="0;0.6;1" dur="2.6s" fill="freeze"/>
+  </rect>
+
+  <!-- Kafka 80% -->
+  <text x="20" y="135" class="lbl">Kafka / Event-Driven Systems</text>
+  <text x="700" y="135" class="pct" text-anchor="end">80%</text>
+  <rect x="20" y="145" width="700" height="14" rx="7" class="track"/>
+  <rect x="20" y="145" height="14" rx="7" fill="url(#barGrad)">
+    <animate attributeName="width" values="0;560;560" keyTimes="0;0.6;1" dur="2.8s" fill="freeze"/>
+  </rect>
+
+  <!-- Docker/K8s 82% -->
+  <text x="20" y="185" class="lbl">Docker &amp; Kubernetes</text>
+  <text x="700" y="185" class="pct" text-anchor="end">82%</text>
+  <rect x="20" y="195" width="700" height="14" rx="7" class="track"/>
+  <rect x="20" y="195" height="14" rx="7" fill="url(#barGrad)">
+    <animate attributeName="width" values="0;574;574" keyTimes="0;0.6;1" dur="3s" fill="freeze"/>
+  </rect>
+
+  <!-- AWS 75% -->
+  <text x="20" y="235" class="lbl">AWS &amp; Cloud Fundamentals</text>
+  <text x="700" y="235" class="pct" text-anchor="end">75%</text>
+  <rect x="20" y="245" width="700" height="14" rx="7" class="track"/>
+  <rect x="20" y="245" height="14" rx="7" fill="url(#barGrad)">
+    <animate attributeName="width" values="0;525;525" keyTimes="0;0.6;1" dur="3.2s" fill="freeze"/>
+  </rect>
+
+  <!-- DSA 85% -->
+  <text x="20" y="285" class="lbl">System Design &amp; DSA</text>
+  <text x="700" y="285" class="pct" text-anchor="end">85%</text>
+  <rect x="20" y="295" width="700" height="14" rx="7" class="track"/>
+  <rect x="20" y="295" height="14" rx="7" fill="url(#barGrad)">
+    <animate attributeName="width" values="0;595;595" keyTimes="0;0.6;1" dur="3.4s" fill="freeze"/>
+  </rect>
+</svg>
