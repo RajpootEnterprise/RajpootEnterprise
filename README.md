@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="animated hero banner"/>
+<img src="./hero-banner.svg" width="100%" alt="animated hero banner"/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=RajpootEnterprise&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/RajpootEnterprise?style=for-the-badge&color=7EE787&label=FOLLOWERS)
@@ -44,7 +44,7 @@ whoami:
 
 <br/><br/>
 
-<img src="./assets/skill-bars.svg" width="90%" alt="animated skill bars"/>
+<img src="./skill-bars.svg" width="90%" alt="animated skill bars"/>
 
 </div>
 
