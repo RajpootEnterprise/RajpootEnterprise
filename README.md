@@ -1,144 +1,175 @@
-# Hi there 👋 I'm Siddhant Singh Rajpoot
-
-**Associate Software Developer @ High Tech Infosystem** | Backend Engineer | Microservices Enthusiast
-
-Building scalable, production-grade systems with a focus on clean architecture and best practices.
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Frameworks & Libraries
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=api&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### Tools & Platforms
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-
----
-
-## 💼 Current Projects
-
-### 🚀 **BroadNet.ai – Production Billing Microservice**
-**Java | Spring Boot | Microservices | Stripe | Kafka | Docker | Kubernetes**
-
-A robust, production-grade billing microservice powering the BroadNet.ai platform, handling millions of transactions with precision and reliability.
-
-**Key Achievements:**
-- Built and maintained end-to-end billing workflows supporting both prepaid and postpaid billing models
-- Integrated Stripe payment gateway for secure, PCI-compliant payment processing
-- Developed within a containerized microservices ecosystem (Docker/Kubernetes)
-- Transitioned from internship to full-time Associate Developer based on performance
-- Collaborated cross-functionally with backend, QA, and product teams using Kafka for event-driven architecture
-
-**Status:** 🟢 Live & Production
-
----
-
-### 📚 **E-Learning Platform – Role-Based Learning Hub**
-**Core Java | Servlets | JSP | MySQL | Role-Based Access Control**
-
-A comprehensive e-learning platform enabling seamless knowledge transfer through structured learning paths and personalized mentoring.
-
-**Key Features:**
-- Role-based access control for Students, Mentors, and Administrators
-- Video-based learning modules with structured curriculum
-- Integrated mentoring system for real-time guidance and support
-- Scalable database design supporting multi-user concurrent access
-
-**Tech Stack:** MVC architecture using Servlets/JSP with MySQL backend
-
-**GitHub:** [View Repository](https://github.com/RajpootEnterprise)
-
----
-
-### 🏢 **Additional Enterprise Experience**
-- **High Tech Infosystem (June 2026 – Present):** Full-time Associate Software Developer
-- **High Tech Infosystem (Feb 2026 – May 2026):** Software Development Intern
-- Successfully converted internship to full-time role through demonstrated technical excellence
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=RajpootEnterprise&theme=dark)](https://git.io/streak-stats)
+<img src="./assets/hero-banner.svg" width="100%" alt="animated hero banner"/>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=RajpootEnterprise&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RajpootEnterprise&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+![Profile Views](https://komarev.com/ghpvc/?username=RajpootEnterprise&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/RajpootEnterprise?style=for-the-badge&color=7EE787&label=FOLLOWERS)
+![Status](https://img.shields.io/badge/STATUS-SHIPPING%20CODE-F778BA?style=for-the-badge)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+<br/>
+
+<div align="center">
+
+## 🧑‍💻 About Me
+
+</div>
+
+```yaml
+whoami:
+  name: "Siddhant Singh Rajpoot"
+  role: "Associate Software Developer @ High Tech Infosystem"
+  focus: ["Microservices", "Distributed Systems", "Cloud Native Backend"]
+  currently_building: "Production billing engine for BroadNet.ai"
+  fun_fact: "Turned an internship into a full-time offer in 4 months 🚀"
+  status: "🟢 Online — shipping billing logic that touches millions of $"
+```
+
+<div align="center">
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=7EE787&center=true&vCenter=true&width=700&lines=%24+deploying+billing-service+...+%E2%9C%94+success;%24+kafka+topic%3A+invoice.created+%E2%86%92+consumed;%24+kubectl+get+pods+%E2%86%92+all+systems+running;%24+git+commit+-m+%27refactor%3A+cleaner+architecture%27" alt="terminal typing"/>
+</a>
+</div>
+
+<br/>
+
+## ⚡ Tech Arsenal — Live & Interactive
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,js,html,css,mysql,docker,kubernetes,kafka,git,aws,postman&theme=dark&perline=6" />
+
+<br/><br/>
+
+<img src="./assets/skill-bars.svg" width="90%" alt="animated skill bars"/>
+
+</div>
+
+<br/>
+
+## 🚀 Featured Work
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 💰 BroadNet.ai — Billing Microservice
+**Java · Spring Boot · Stripe · Kafka · Docker · K8s**
+
+Production-grade billing engine processing millions of prepaid/postpaid transactions.
+
+- 🔗 PCI-compliant Stripe integration
+- 📦 Containerized microservices ecosystem
+- 📡 Kafka-driven event architecture
+- 🏆 Intern → Full-time in 4 months
+
+![Live](https://img.shields.io/badge/🟢-LIVE_IN_PRODUCTION-brightgreen?style=flat-square)
+![Uptime](https://img.shields.io/badge/uptime-99.9%25-58A6FF?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 E-Learning Platform
+**Core Java · Servlets · JSP · MySQL**
+
+Role-based learning hub for Students, Mentors & Admins.
+
+- 🔐 RBAC across three user roles
+- 🎥 Structured video learning modules
+- 👨‍🏫 Real-time mentoring system
+- 🗄️ Concurrent-safe MVC architecture
+
+[![Repo](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/RajpootEnterprise)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:58A6FF,100:7EE787&height=3&width=900"/>
+</div>
+
+<br/>
+
+## 📈 GitHub Analytics — Refreshing Live
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=RajpootEnterprise&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" width="49%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RajpootEnterprise&theme=tokyonight&hide_border=true" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajpootEnterprise&layout=compact&theme=tokyonight&hide_border=true" width="45%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RajpootEnterprise&theme=tokyo-night&hide_border=true" width="52%" />
+
+### 🏆 Trophy Case
+
+<img src="https://github-profile-trophy.vercel.app/?username=RajpootEnterprise&theme=tokyonight&no-frame=true&row=1&margin-w=12&column=6" width="100%"/>
+
+</div>
+
+<br/>
 
 ## 🎓 Education & Certifications
 
-**Bachelor of Technology (B.Tech)** | Baderia Global Institute of Engineering and Management  
-GPA: 8.5/10
+<table align="center" width="100%">
+<tr><td>
 
-### Certifications
-- 🏆 **AWS Cloud Quest: Cloud Practitioner** – Amazon Web Services (Hands-on, gamified cloud fundamentals)
+**🏫 B.Tech** — Baderia Global Institute of Engineering and Management · GPA: **8.5/10**
 
-### Trainings & Recognitions
-- 🔬 **5G Advance Competence Training** – TSSC (Networking, Signaling, Hardware, Research)
-- 🏅 **Smart India Hackathon (SIH)** – Participant (National-level Government of India initiative)
-- 🎯 **Odoo Hackathon** – Real-world problem-solving challenges
-- 🎪 **College Tech Fest** – Best Judge Award for evaluating technical events
+| Certification / Training | Issuer |
+|---|---|
+| 🏆 AWS Cloud Quest: Cloud Practitioner | Amazon Web Services |
+| 🔬 5G Advance Competence Training | TSSC |
+| 🏅 Smart India Hackathon (SIH) | Govt. of India |
+| 🎯 Odoo Hackathon | Odoo |
+| 🎪 Best Judge Award — College Tech Fest | — |
 
----
+</td></tr>
+</table>
 
-## 🎯 Core Competencies
+<br/>
 
-- **Microservices Architecture** – Designing and implementing scalable distributed systems
-- **System Design & DSA** – Strong foundation in algorithms and data structures
-- **Production Development** – Experience with live, high-traffic systems
-- **Payment Integration** – Stripe and third-party gateway integration expertise
-- **Cloud & DevOps** – Docker, Kubernetes, CI/CD pipelines, AWS
-- **RESTful API Design** – Building robust, maintainable backend APIs
-- **Event-Driven Architecture** – Kafka-based message streaming and processing
+## 🧭 Core Competencies
 
----
+<div align="center">
 
-## 📫 Let's Connect!
+`Microservices Architecture` • `System Design & DSA` • `Payment Integration` • `Event-Driven Systems`
+`RESTful API Design` • `Cloud & DevOps` • `CI/CD Pipelines` • `Production Debugging`
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 💬 Live Dev Quote
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+</div>
+
+<br/>
+
+## 📫 Let's Connect
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/siddhantsinghrajpoot)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RajpootEnterprise)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/uogSwgQry5)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siddhantsinghrajpoot91@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siddhantsinghrajpoot91@gmail.com)
 
-**Phone:** +91 6266759537
+**📱 +91 6266759537**
 
 </div>
 
----
-
-## 💡 What I'm Currently Focused On
-
-- Deepening expertise in **system design and scalability patterns**
-- Building **high-performance backend systems**
-- Contributing to **open-source microservices projects**
-- Exploring advanced **Kubernetes orchestration** techniques
-
----
-
 <div align="center">
 
-**⭐ If you find my work interesting, consider giving my projects a star!**
+**⭐ If any of this resonates, drop a star on my repos — it fuels the next build.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
 
 </div>
