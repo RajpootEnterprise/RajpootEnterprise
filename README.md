@@ -104,10 +104,6 @@ Role-based learning hub for Students, Mentors & Admins.
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajpootEnterprise&layout=compact&theme=tokyonight&hide_border=true" width="45%" />
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=RajpootEnterprise&theme=tokyo-night&hide_border=true" width="52%" />
 
-### 🏆 Trophy Case
-
-<img src="https://github-profile-trophy.vercel.app/?username=RajpootEnterprise&theme=tokyonight&no-frame=true&row=1&margin-w=12&column=6" width="100%"/>
-
 </div>
 
 <br/>
