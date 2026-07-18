@@ -107,7 +107,7 @@ Role-based learning hub for Students, Mentors & Admins.
 <div align="center">
 
 <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=RajpootEnterprise&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&cache_seconds=1800" width="49%" />
-<img src="https://github-readme-streak-stats-psi.vercel.app?user=RajpootEnterprise&theme=tokyonight&hide_border=true" width="49%" />
+<img src="https://streak-stats.demolab.com?user=RajpootEnterprise&theme=tokyonight&hide_border=true&mode=daily" width="49%" />
 
 <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=RajpootEnterprise&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" width="45%" />
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=RajpootEnterprise&theme=tokyo-night&hide_border=true" width="52%" />
