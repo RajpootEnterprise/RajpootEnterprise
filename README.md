@@ -36,6 +36,10 @@ whoami:
 
 <br/>
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:2c5364,50:203a43,100:0f2027&height=90&section=header&text=Tech%20Arsenal&fontColor=7EE787&fontSize=32&animation=twinkling"/>
+</div>
+
 ## ⚡ Tech Arsenal — Live & Interactive
 
 <div align="center">
@@ -49,6 +53,10 @@ whoami:
 </div>
 
 <br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:2c5364,50:203a43,100:0f2027&height=90&section=header&text=Featured%20Work&fontColor=7EE787&fontSize=32&animation=twinkling"/>
+</div>
 
 ## 🚀 Featured Work
 
@@ -66,8 +74,8 @@ Production-grade billing engine processing millions of prepaid/postpaid transact
 - 📡 Kafka-driven event architecture
 - 🏆 Intern → Full-time in 4 months
 
-![Live](https://img.shields.io/badge/🟢-LIVE_IN_PRODUCTION-brightgreen?style=flat-square)
-![Uptime](https://img.shields.io/badge/uptime-99.9%25-58A6FF?style=flat-square)
+![Live](https://img.shields.io/badge/🟢-LIVE_IN_PRODUCTION-brightgreen?style=flat-square&labelColor=black)
+![Uptime](https://img.shields.io/badge/uptime-99.9%25-58A6FF?style=flat-square&labelColor=black)
 
 </td>
 <td width="50%" valign="top">
@@ -98,10 +106,10 @@ Role-based learning hub for Students, Mentors & Admins.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RajpootEnterprise&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RajpootEnterprise&theme=tokyonight&hide_border=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=RajpootEnterprise&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&cache_seconds=1800" width="49%" />
+<img src="https://streak-stats.demolab.com?user=RajpootEnterprise&theme=tokyonight&hide_border=true" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajpootEnterprise&layout=compact&theme=tokyonight&hide_border=true" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajpootEnterprise&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" width="45%" />
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=RajpootEnterprise&theme=tokyo-night&hide_border=true" width="52%" />
 
 </div>
@@ -143,11 +151,15 @@ Role-based learning hub for Students, Mentors & Admins.
 
 ### 💬 Live Dev Quote
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="dev quote" />
 
 </div>
 
 <br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:2c5364,50:203a43,100:0f2027&height=90&section=header&text=Let's%20Connect&fontColor=7EE787&fontSize=32&animation=twinkling"/>
+</div>
 
 ## 📫 Let's Connect
 
